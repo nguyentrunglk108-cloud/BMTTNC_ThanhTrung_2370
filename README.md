@@ -1,2 +1,2 @@
 # BMTTNC_ThanhTrung_2370
-23DTHB3_NguyenThanhTrung_2380602370
+NguyenThanhTrung_2380602370_23DTHB3
